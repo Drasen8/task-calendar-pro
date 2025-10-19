@@ -1,4 +1,4 @@
-# Nelito Cabesa - Gestor de Tareas
+# Task Calendar Pro - Gestor de Tareas
 
 Una aplicación web para gestionar tareas diarias con seguimiento de tiempo, construida con Next.js y optimizada para GitHub Pages.
 
